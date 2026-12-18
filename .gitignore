@@ -1,0 +1,7 @@
+build/
+*.o
+*.elf
+*.iso
+*.img
+third_party/limine/limine
+third_party/limine/*.o

@@ -1,0 +1,34 @@
+[WinterBridge] Kernel starting...
+[WinterBridge] Version: 0.1.0-phase1
+[WinterBridge] Architecture: aarch64 (boot: QEMU-virt-FDT)
+[INFO]  AArch64: Running at EL1
+[WinterBridge] CPU initialization complete (CPU ID: 0)
+[INFO]  PMM: 294912 total pages (1152 MiB), 32707 free pages, bitmap at 0x40000000
+[INFO]  AArch64: MMU enabled (4-level TTBR0_EL1=0x40009000)
+[INFO]  VMM: Virtual memory subsystem initialized
+[INFO]  KHeap: Initialized (64 KiB)
+[WinterBridge] Memory subsystem initialized
+[INFO]  AArch64: VBAR_EL1 and GICv2 initialized (Timer PPI=30)
+[WinterBridge] Interrupt subsystem initialized
+[INFO]  Timer (AArch64 Generic): CNTFRQ=62500000 Hz, interval=625000 (100 Hz)
+[WinterBridge] Timer initialized
+[INFO]  Scheduler: Cooperative round-robin foundation ready
+[WinterBridge] Scheduler initialized
+[WinterBridge] Running kernel self-tests...
+[TEST] Architecture Identification          : PASS
+[TEST] Memory-Map Validation                : PASS
+[TEST] Physical Page Allocation             : PASS
+[TEST] Physical Page Deallocation           : PASS
+[TEST] Virtual Memory Mapping/Unmapping     : PASS
+[TEST] Kernel Heap Allocator                : PASS
+[DEBUG] Self-test debug log check
+[INFO]  Self-test info log check
+[WARN]  Self-test warn log check
+[TEST] Serial Logging (printk)              : PASS
+[INFO]  Timer progression: t0=17 -> t1=18
+[TEST] Timer Tick Progression               : PASS
+[INFO]  Scheduler test: ready_before=1, ran=1
+[TEST] Scheduler & Context Switch           : PASS
+[WinterBridge] Kernel self-tests passed
+[WinterBridge] System ready
+qemu-system-aarch64: terminating on signal 15 from pid 3370 (timeout)
